@@ -1,0 +1,66 @@
+support,itemsets
+0.202,frozenset({'Blender'})
+0.182,frozenset({'Bread'})
+0.186,frozenset({'Headphones'})
+0.188,frozenset({'Jacket'})
+0.198,frozenset({'Jeans'})
+0.168,frozenset({'Kettle'})
+0.176,frozenset({'Keyboard'})
+0.188,frozenset({'Laptop'})
+0.194,frozenset({'Milk'})
+0.164,frozenset({'Monitor'})
+0.19,frozenset({'Mouse'})
+0.2,frozenset({'Rice'})
+0.2,frozenset({'Sneakers'})
+0.188,frozenset({'Sugar'})
+0.188,frozenset({'T-shirt'})
+0.196,frozenset({'Toaster'})
+0.03,"frozenset({'Bread', 'Blender'})"
+0.032,"frozenset({'Blender', 'Jacket'})"
+0.03,"frozenset({'Laptop', 'Blender'})"
+0.038,"frozenset({'Sneakers', 'Blender'})"
+0.046,"frozenset({'Sugar', 'Blender'})"
+0.054,"frozenset({'Toaster', 'Blender'})"
+0.03,"frozenset({'Keyboard', 'Bread'})"
+0.032,"frozenset({'Laptop', 'Bread'})"
+0.034,"frozenset({'Bread', 'Mouse'})"
+0.036,"frozenset({'Bread', 'Rice'})"
+0.03,"frozenset({'Bread', 'T-shirt'})"
+0.046,"frozenset({'Bread', 'Toaster'})"
+0.036,"frozenset({'Jacket', 'Headphones'})"
+0.04,"frozenset({'Laptop', 'Headphones'})"
+0.03,"frozenset({'Headphones', 'Rice'})"
+0.032,"frozenset({'Sugar', 'Headphones'})"
+0.036,"frozenset({'Headphones', 'T-shirt'})"
+0.036,"frozenset({'Toaster', 'Headphones'})"
+0.036,"frozenset({'Jeans', 'Jacket'})"
+0.03,"frozenset({'Jacket', 'Kettle'})"
+0.036,"frozenset({'Jacket', 'Rice'})"
+0.034,"frozenset({'Sneakers', 'Jacket'})"
+0.03,"frozenset({'Jeans', 'Kettle'})"
+0.032,"frozenset({'Keyboard', 'Jeans'})"
+0.042,"frozenset({'Milk', 'Jeans'})"
+0.03,"frozenset({'Jeans', 'Mouse'})"
+0.034,"frozenset({'Jeans', 'Rice'})"
+0.036,"frozenset({'Sneakers', 'Jeans'})"
+0.032,"frozenset({'Jeans', 'T-shirt'})"
+0.032,"frozenset({'Laptop', 'Kettle'})"
+0.03,"frozenset({'Milk', 'Kettle'})"
+0.03,"frozenset({'Kettle', 'Mouse'})"
+0.032,"frozenset({'Keyboard', 'Rice'})"
+0.032,"frozenset({'Laptop', 'Monitor'})"
+0.032,"frozenset({'Laptop', 'Rice'})"
+0.03,"frozenset({'Laptop', 'Sneakers'})"
+0.04,"frozenset({'Laptop', 'T-shirt'})"
+0.038,"frozenset({'Milk', 'Mouse'})"
+0.034,"frozenset({'Milk', 'Rice'})"
+0.032,"frozenset({'Milk', 'Sneakers'})"
+0.036,"frozenset({'Milk', 'Toaster'})"
+0.032,"frozenset({'Rice', 'Monitor'})"
+0.04,"frozenset({'Sneakers', 'Monitor'})"
+0.034,"frozenset({'Sugar', 'Monitor'})"
+0.03,"frozenset({'Sneakers', 'Mouse'})"
+0.036,"frozenset({'Sugar', 'Mouse'})"
+0.042,"frozenset({'Toaster', 'Mouse'})"
+0.044,"frozenset({'Sneakers', 'Rice'})"
+0.05,"frozenset({'Rice', 'T-shirt'})"
